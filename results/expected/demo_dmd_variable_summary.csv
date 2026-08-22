@@ -1,0 +1,10 @@
+﻿K,field,parameter,compressor,compressor_dim,regressor,pls_n_components,Model RMSE
+DEMO-PCA8,P,Positive contribution chi,PCA,8,ridge,,0.09775482301101364
+DEMO-PCA8,P,Temporal factor G,PCA,8,ridge,,0.708490302349545
+DEMO-PCA8,P,Zero contribution c0,PCA,8,ridge,,0.04524322151292648
+DEMO-PCA8,U,Positive contribution chi,PCA,8,ridge,,0.07466808406758318
+DEMO-PCA8,U,Temporal factor G,PCA,8,ridge,,0.7447670305102569
+DEMO-PCA8,U,Zero contribution c0,PCA,8,ridge,,0.08463433806279519
+DEMO-PCA8,V,Positive contribution chi,PCA,8,ridge,,0.17299642344861324
+DEMO-PCA8,V,Temporal factor G,PCA,8,ridge,,0.8484494282972139
+DEMO-PCA8,V,Zero contribution c0,PCA,8,ridge,,0.030818474968517084

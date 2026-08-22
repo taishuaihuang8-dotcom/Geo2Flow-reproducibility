@@ -1,0 +1,14 @@
+{
+  "release_scope": "software demonstration only",
+  "case_count": 12,
+  "spatial_grid": [32, 24],
+  "sampling_instants": 550,
+  "geometry_window": [-0.5, 1.0, -0.5, 0.5],
+  "dmd_positive_frequency_modes": 3,
+  "pod_fluctuation_modes": 8,
+  "geometry_principal_components": 8,
+  "reduced_variable_principal_components": 8,
+  "ridge_alpha": 1.0,
+  "split_ratio": [0.8, 0.2],
+  "seeds": [20260531, 20260537, 20260543, 20260549, 20260555, 20260561, 20260567, 20260573, 20260579, 20260585]
+}

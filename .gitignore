@@ -1,0 +1,14 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Locally generated demonstration outputs
+results/generated_run_*/
+results/demo_run/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.log

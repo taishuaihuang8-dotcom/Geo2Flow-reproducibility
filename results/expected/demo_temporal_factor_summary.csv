@@ -1,0 +1,4 @@
+﻿K,window_id,lambda_mode,field,lambda_component,compressor,compressor_dim,regressor,pls_n_components,Model RMSE
+DEMO-PCA8,S0,L4,P,temporal_factor_G,PCA,8,ridge,,0.708490302349545
+DEMO-PCA8,S0,L4,U,temporal_factor_G,PCA,8,ridge,,0.7447670305102569
+DEMO-PCA8,S0,L4,V,temporal_factor_G,PCA,8,ridge,,0.8484494282972139
