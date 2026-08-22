@@ -6,4 +6,4 @@
 
 `manifests/` records the selected cases and retained DMD spectral parameters. The 12-case selections span approximately uniform ranks of the ordered 334-case geometry list.
 
-The data are CFD-derived research artifacts. They may be used for research, education, and software verification with citation of the associated article and versioned repository. They are not licensed by the repository MIT License. A final data license and DOI must be selected before public release.
+The data are CFD-derived research artifacts. They may be used for research, education, and software verification with citation of the associated article and versioned repository. They are licensed under CC BY 4.0; see `LICENSE.md`. They are not licensed by the repository MIT License. A versioned repository release and archival DOI will be added before public release.
