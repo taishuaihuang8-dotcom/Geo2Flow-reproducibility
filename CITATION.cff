@@ -4,7 +4,6 @@ title: "Geo2Flow reproducibility package"
 version: "0.1.0"
 date-released: "2026-08-22"
 license: "MIT"
-# Add all authors, the public repository URL, and the archived DOI before release.
 authors:
   - family-names: "Huang"
     given-names: "Taishuai"
