@@ -2,7 +2,6 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the associated Geo2Flow article and this repository release."
 title: "Geo2Flow reproducibility package"
 version: "0.1.0"
-date-released: "2026-08-22"
 license: "MIT"
 authors:
   - family-names: "Huang"
