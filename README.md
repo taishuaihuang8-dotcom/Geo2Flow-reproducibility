@@ -56,4 +56,4 @@ The full processed CFD windows and complete DMD/POD libraries are large collecti
 
 ## License and citation
 
-The source code is distributed under the MIT License. The CFD-derived demonstration data have separate use terms described in `docs/DATA.md`; do not assume that the code license applies to the data. Complete `CITATION.cff` with the final author list, repository URL, and DOI before public release.
+The source code is distributed under the MIT License. The CFD-derived demonstration data have separate use terms described in `docs/DATA.md`; do not assume that the code license applies to the data. 
