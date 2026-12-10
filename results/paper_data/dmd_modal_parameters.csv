@@ -1,13 +1,13 @@
 K,field,parameter,compressor,compressor_dim,regressor,pls_n_components,Model RMSE
-M18,P,Positive contribution chi,PCA,24,ridge,,0.12834879590434414
-M18,P,Temporal factor G,PCA,24,ridge,,0.5215953546209332
-M18,P,Zero contribution c0,PCA,24,ridge,,0.17365720211447416
-M18,U,Positive contribution chi,PCA,24,ridge,,0.06904500272878984
-M18,U,Temporal factor G,PCA,24,ridge,,0.5066914459055302
-M18,U,Zero contribution c0,PCA,24,ridge,,0.029895166148617994
-M18,V,Positive contribution chi,PCA,24,ridge,,0.11427949535156245
-M18,V,Temporal factor G,PCA,24,ridge,,0.5118066608145669
-M18,V,Zero contribution c0,PCA,24,ridge,,0.011497158196778757
+Geo2Flow-v0.1.2,P,Positive contribution chi,PCA,24,ridge,,0.12834879590434414
+Geo2Flow-v0.1.2,P,Temporal factor G,PCA,24,ridge,,0.5215953546209332
+Geo2Flow-v0.1.2,P,Zero contribution c0,PCA,24,ridge,,0.17365720211447416
+Geo2Flow-v0.1.2,U,Positive contribution chi,PCA,24,ridge,,0.06904500272878984
+Geo2Flow-v0.1.2,U,Temporal factor G,PCA,24,ridge,,0.5066914459055302
+Geo2Flow-v0.1.2,U,Zero contribution c0,PCA,24,ridge,,0.029895166148617994
+Geo2Flow-v0.1.2,V,Positive contribution chi,PCA,24,ridge,,0.11427949535156245
+Geo2Flow-v0.1.2,V,Temporal factor G,PCA,24,ridge,,0.5118066608145669
+Geo2Flow-v0.1.2,V,Zero contribution c0,PCA,24,ridge,,0.011497158196778757
 M16-D2,P,Positive contribution chi,PCA,24,ridge,,0.2662456409688242
 M16-D2,P,Temporal factor G,PCA,24,ridge,,0.5184951870450114
 M16-D2,P,Zero contribution c0,PCA,24,ridge,,0.8921307334685613

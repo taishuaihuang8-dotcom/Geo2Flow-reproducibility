@@ -1,7 +1,7 @@
 K,window_id,lambda_mode,field,lambda_component,compressor,compressor_dim,regressor,pls_n_components,Model RMSE
-M18,S0,L4,P,temporal_factor_G,PCA,24,ridge,,0.5215953546209332
-M18,S0,L4,U,temporal_factor_G,PCA,24,ridge,,0.5066914459055302
-M18,S0,L4,V,temporal_factor_G,PCA,24,ridge,,0.5118066608145669
+Geo2Flow-v0.1.2,S0,L4,P,temporal_factor_G,PCA,24,ridge,,0.5215953546209332
+Geo2Flow-v0.1.2,S0,L4,U,temporal_factor_G,PCA,24,ridge,,0.5066914459055302
+Geo2Flow-v0.1.2,S0,L4,V,temporal_factor_G,PCA,24,ridge,,0.5118066608145669
 M16-D2,S0,L4,P,temporal_factor_G,PCA,24,ridge,,0.5184951870450114
 M16-D2,S0,L4,U,temporal_factor_G,PCA,24,ridge,,0.5116924762415965
 M16-D2,S0,L4,V,temporal_factor_G,PCA,24,ridge,,0.5015084369681447
