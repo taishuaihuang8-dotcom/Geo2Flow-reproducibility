@@ -57,3 +57,8 @@ The full processed CFD windows and complete DMD/POD libraries are large collecti
 ## License and citation
 
 The source code is distributed under the MIT License. The CFD-derived demonstration data have separate use terms described in `docs/DATA.md`; do not assume that the code license applies to the data. 
+
+
+## M18 manuscript revision
+
+The M18 revision updates the phase origins of 33 of the 334 research cases. The 12 compact demonstration cases are outside this subset. Historical comparison rows retain their original identifiers. The M18 rows in the full-study tables in results/paper_data report averages over ten splits with 267 training and 67 test cases per split. The demo fits its own models on the compact data.

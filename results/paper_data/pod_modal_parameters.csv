@@ -1,13 +1,13 @@
-﻿K,field,parameter,metric,compressor,compressor_dim,regressor,pls_n_components,Model
-M16-0,P,Mean field,RMSE,PCA,24,ridge,,0.019135677880649488
-M16-0,P,POD modes,RMSE,PCA,24,ridge,,0.011402136641737707
-M16-0,P,Temporal coeff.,NRMSE,PCA,24,ridge,,2.388349194816681
-M16-0,U,Mean field,RMSE,PCA,24,ridge,,0.02860689578160141
-M16-0,U,POD modes,RMSE,PCA,24,ridge,,0.0120490716750428
-M16-0,U,Temporal coeff.,NRMSE,PCA,24,ridge,,2.544634274712309
-M16-0,V,Mean field,RMSE,PCA,24,ridge,,0.01165214140146533
-M16-0,V,POD modes,RMSE,PCA,24,ridge,,0.011454267218765617
-M16-0,V,Temporal coeff.,NRMSE,PCA,24,ridge,,3.072380895059986
+K,field,parameter,metric,compressor,compressor_dim,regressor,pls_n_components,Model
+M18,P,Mean field,RMSE,PCA,24,ridge,,0.029020520390101136
+M18,P,POD modes,RMSE,PCA,24,ridge,,0.011457040205108782
+M18,P,Temporal coeff.,RMSE,PCA,24,ridge,,2.3665475490687906
+M18,U,Mean field,RMSE,PCA,24,ridge,,0.028091637777001743
+M18,U,POD modes,RMSE,PCA,24,ridge,,0.012025666704206978
+M18,U,Temporal coeff.,RMSE,PCA,24,ridge,,2.5102816423686414
+M18,V,Mean field,RMSE,PCA,24,ridge,,0.011629361157557526
+M18,V,POD modes,RMSE,PCA,24,ridge,,0.011433745473699545
+M18,V,Temporal coeff.,RMSE,PCA,24,ridge,,3.067828295762953
 M16-D2,P,Mean field,RMSE,PCA,24,ridge,,0.019135677880649488
 M16-D2,P,POD modes,RMSE,PCA,24,ridge,,0.011402136641737707
 M16-D2,P,Temporal coeff.,NRMSE,PCA,24,ridge,,2.388349194816681
