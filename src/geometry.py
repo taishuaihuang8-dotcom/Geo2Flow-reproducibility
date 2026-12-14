@@ -80,9 +80,9 @@ def five_channel_geometry(vertex_f_y: float, window: tuple[float, float, float, 
     solid_flat = points_inside_polygon(points, polygon)
     signed_distance = boundary_distance(points, polygon)
     signed_distance[solid_flat] *= -1.0
-    xmin, xmax, ymin, ymax = window
-    x_channel = 2.0 * (xx - xmin) / (xmax - xmin) - 1.0
-    y_channel = 2.0 * (yy - ymin) / (ymax - ymin) - 1.0
+    fluid = (~solid_flat).reshape(height, width)
+    x_channel = fluid / (1.0 + np.exp(-xx))
+    y_channel = fluid * np.exp(-np.abs(yy))
     solid_channel = solid_flat.reshape(height, width).astype(np.float32)
     distance_channel = np.clip(signed_distance, -0.08, 0.08).reshape(height, width).astype(np.float32) / 0.08
     boundary_channel = np.exp(-np.abs(signed_distance) / 0.02).reshape(height, width).astype(np.float32)
